@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="584" viewBox="0 0 920 584" role="img" aria-labelledby="title description">
+  <title id="title">平准基金如何缓和股市的连锁抛售</title>
+  <desc id="description">股价下跌可能触发强制平仓和恐慌性抛售。卖盘增加，买盘不足时跌势加剧。平准基金买入指数基金，承接部分抛盘，减轻下跌压力。</desc>
+  <defs>
+    <marker id="red" markerWidth="10" markerHeight="10" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#b34b33"/></marker>
+    <marker id="teal" markerWidth="10" markerHeight="10" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#147268"/></marker>
+  </defs>
+  <rect width="920" height="584" rx="22" fill="#faf8f2"/>
+  <g font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle">
+    <g font-size="24" font-weight="bold">
+      <text x="309" y="52" fill="#923923">抛售如何自我强化</text>
+      <text x="753" y="52" fill="#0f675d">平准基金如何介入</text>
+    </g>
+    <path d="M610 29V363" stroke="#d9d6ca" stroke-width="2" stroke-dasharray="6 7"/>
+    <g stroke="#b34b33" stroke-width="3" fill="none" marker-end="url(#red)">
+      <path d="M310 147V174H188V199"/>
+      <path d="M310 147V174H455V199"/>
+      <path d="M188 271V300H310V329"/>
+      <path d="M455 271V300H310V329"/>
+      <path d="M310 397V478"/>
+      <path d="M167 513H65Q40 513 40 488V139Q40 114 65 114H161"/>
+    </g>
+    <g fill="#f7e4d9" stroke="#e9c3b1" stroke-width="1.5">
+      <rect x="167" y="81" width="286" height="66" rx="12"/>
+      <rect x="74" y="205" width="228" height="66" rx="12"/>
+      <rect x="341" y="205" width="228" height="66" rx="12"/>
+      <rect x="167" y="334" width="286" height="63" rx="12"/>
+      <rect x="167" y="484" width="286" height="60" rx="12"/>
+    </g>
+    <g fill="#542c22" font-size="25" font-weight="bold">
+      <text x="310" y="123">股价下跌</text>
+      <text x="188" y="247">触发强制平仓</text>
+      <text x="455" y="247">投资者恐慌抛售</text>
+      <text x="310" y="374">卖盘增加</text>
+      <text x="310" y="523">跌势加剧</text>
+    </g>
+    <text x="225" y="447" fill="#88442c" font-size="21">买盘不足时</text>
+    <rect x="644" y="81" width="218" height="66" rx="12" fill="#12685e"/>
+    <text x="753" y="123" font-size="25" fill="white" font-weight="bold">买入 ETF</text>
+    <path d="M753 148V211" fill="none" stroke="#147268" stroke-width="3" marker-end="url(#teal)"/>
+    <rect x="630" y="217" width="246" height="105" rx="12" fill="#d8eee6"/>
+    <g font-size="24" font-weight="bold" fill="#0d574f"><text x="753" y="257">承接部分抛盘</text><text x="753" y="295">减轻下跌压力</text></g>
+    <path d="M753 322V408Q753 437 724 437H336M336 417V457" fill="none" stroke="#147268" stroke-width="5" stroke-linecap="round"/>
+    <text x="545" y="424" font-size="22" fill="#0d675d">削弱这一步的传导</text>
+    <text x="702" y="530" font-size="19" fill="#625d54">示意图 · 干预效果取决于市场状况</text>
+  </g>
+</svg>
